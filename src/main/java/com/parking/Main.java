@@ -14,7 +14,7 @@ public class Main {
                 String n=sc.nextLine();
                 service.parkVehicle(new Vehicle(n,"Car"));
             } else if (ch==2){
-                System.out.print("Number:");
+               System.out.println("Thank you for using Parking Management System!");
                 service.removeVehicle(sc.nextLine());
             } else break;
         }
